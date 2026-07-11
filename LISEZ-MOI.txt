@@ -1,0 +1,16 @@
+CHIMS SAID SERVICES — Site avec photos
+
+À envoyer sur GitHub :
+- index.html
+- chims-said-services.jpg
+- painting.jpg
+- cleaning.jpg
+- renovation.jpg
+- tiles.jpg
+
+Important :
+Décompressez le ZIP, puis téléversez tous les fichiers ensemble.
+Ne téléversez pas uniquement le fichier ZIP.
+
+Les photos sont des illustrations gratuites provenant de Pexels.
+Elles ne sont pas présentées comme des réalisations réelles de l’entreprise.
